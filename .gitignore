@@ -1,0 +1,11 @@
+# Row-level MIMIC data and derived files must never be committed (PhysioNet DUA)
+work/
+mimic/
+outputs/
+*.parquet
+*.npy
+*.pkl
+*.csv
+*.csv.gz
+grid_search_results*/
+__pycache__/
